@@ -2,4 +2,4 @@
 User-agent:*
 Disallow:
 
-Sitemap: https://oragekk.me/Zzh/sitemap.xml
+Sitemap: https://zzhgitup.github.io/Zzh/sitemap.xml

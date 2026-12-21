@@ -1,0 +1,1 @@
+import{_ as o,r as t,o as c,c as n,d as s,f as a,a as r}from"./app-0182970d.js";const _={},l=r("p",null,"“GTA6 首支预告片”",-1);function i(m,d){const e=t("BiliBili");return c(),n("div",null,[l,s(e,{bvid:"BV1tb4y1L7yA"}),a(" more ")])}const B=o(_,[["render",i],["__file","3.html.vue"]]);export{B as default};
