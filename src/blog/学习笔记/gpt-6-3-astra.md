@@ -55,7 +55,7 @@ console.log(result.output_text);
 
 固定推理强度可选 `low`、`medium`、`high`、`xhigh` 和 `max`。跨多次工具调用的长任务也可以使用持续推理（persistent reasoning），此时应省略固定的推理强度参数。
 
-**回到这个博客。** 实际请求 [说说页面](/news/) 得到 200，标题是“说说 | ZiHao Blog”，发布分支里也找到了 `news/index.html`。同一时间，首页链接指向的 `news.html` 却返回 404。这就把问题缩小到了导航链接。下一步可以把导航目标从 `/news` 改为 `/news/`，再检查构建结果是否保留了末尾的斜杠。
+**回到这个博客。** 实际请求 [说说页面](https://zzhgitup.github.io/Zzh/news/) 得到 200，标题是“说说 | ZiHao Blog”，发布分支里也找到了 `news/index.html`。同一时间，首页链接指向的 `news.html` 却返回 404。这就把问题缩小到了导航链接。下一步可以把导航目标从 `/news` 改为 `/news/`，再检查构建结果是否保留了末尾的斜杠。
 
 ## 长上下文有一道成本分界线
 
