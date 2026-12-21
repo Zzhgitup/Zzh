@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 200">
+<defs>
+<linearGradient id="bg" x2="1" y2=".8"><stop stop-color="#fff5a1"/><stop offset="1" stop-color="#ffcd13"/></linearGradient>
+<linearGradient id="b" x2=".35" y2="1"><stop stop-color="#fff885"/><stop offset="1" stop-color="#ffda04"/></linearGradient>
+<filter id="s" x="-60%" y="-60%" width="220%" height="240%"><feDropShadow dx="1" dy="14" stdDeviation="12" flood-color="#995200" flood-opacity=".45"/></filter>
+</defs>
+<path fill="url(#bg)" d="M0 0h330v200H0z"/>
+<g transform="translate(164 96) rotate(-13) skewX(5)" filter="url(#s)">
+<rect fill="#e49f00" x="-64" y="-51" rx="22" width="132" height="121"/>
+<rect fill="#ffc000" x="-65" y="-56" rx="21" width="131" height="121"/>
+<rect fill="url(#b)" stroke="#fff7a0" stroke-width="2" x="-66" y="-62" rx="19" width="130" height="120"/>
+<text x="49" y="41" text-anchor="end" font-family="Arial,sans-serif" font-size="67" font-weight="bold" letter-spacing="-4">JS</text>
+</g></svg>

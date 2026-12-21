@@ -1,60 +1,22 @@
 ---
-icon: people
-date: 2023-03-12
+title: 关于我
 sidebar: false
-category:
-  - About
-tag:
-  - About
+toc: false
+pageInfo: false
 comment: false
+article: false
 ---
 
-# 关于我
+我是子豪，一名前端开发者。平时用 React、Vue 构建 Web 应用，也用 React Native 和 Electron 做移动端和桌面端的项目。
 
-[[toc]]
+我喜欢把开发中遇到的问题写下来。比如，怎么用生成器实现 [async / await](./blog/学习笔记/实现async-await.md)，以及怎样借助 [GPT-6.3 Astra](./blog/学习笔记/gpt-6-3-astra.md) 排查博客里的一条失效链接。
 
-## Profile
+## 常用工具
 
-:::tip Profile
-大前端工程师 ReactNative、React、Vue、Electron 是主要方向| 期待与你一起发现更大的世界 测试
-:::
+- **语言与界面**　JavaScript、TypeScript、HTML、CSS、Sass、Figma
+- **应用开发**　React、Vue、React Native、Electron、Node.js
+- **数据与环境**　MySQL、MongoDB、Redis、Linux、Git
 
-## Skills
+## 找到我
 
-### Languages
-
-<img src="https://skillicons.dev/icons?i=javascript,ts,html,css,java,md,sass,bash&theme=dark&&perline=10" alt="Skills"/>
-
-### Frameworks
-
-<img src="https://skillicons.dev/icons?i=vue,nodejs,react,reactivex,redux&theme=dark&&perline=10" alt="Skills"/>
-
-### Databases
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark&&perline=10" alt="Skills"/>
-
-### Hardwares
-
-<img src="https://skillicons.dev/icons?i=raspberrypi&theme=dark&&perline=10" alt="Skills"/>
-
-### Others
-
-<img src="https://skillicons.dev/icons?i=vim,vscode,androidstudio,figma,git,github,gitlab,idea,linux,postman,powershell,svg,twitter&theme=dark&&perline=10" alt="Skills"/>
-
-## Github Summary
-
-<img src="https://github-profile-trophy.vercel.app/?username=Zzhgitup&theme=radical&margin-w=25" alt="Github Summary"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zzhgitup&theme=radical&layout=compact&bg_color=30,ef475d,904e95&title_color=fff&text_color=fff" />
-<img src="https://github-readme-stats.vercel.app/api?username=Zzhgitup&count_private=true&show_icons=true&theme=radical&bg_color=30,ef475d,904e95&title_color=fff&text_color=fff" />
-
-<!-- ## Preview
-
-![:Augenestern-creator](https://count.getloli.com/get/@:Zzhgitup?theme=gelbooru-h) -->
-
-## Activity Graph
-
-[![Ashutosh's github activity graph](https://github-readme-activity-graph-sandy.vercel.app/graph?username=Zzhgitup&theme=dracula)](https://github.com/Zzhgitup/github-readme-activity-graph)
-
-## 关于本站
-
-[传送门](/about)
+[GitHub](https://github.com/Zzhgitup) · [项目](./projects.md) · [关于本站](./about.md) · [给我留言](./visitorsbook.md)
